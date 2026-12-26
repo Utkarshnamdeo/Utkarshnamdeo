@@ -1,88 +1,64 @@
-# Hi, I'm Utkarsh Namdeo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Utkarsh Namdeo, Senior Software Engineer, Berlin" width="100%">
+</picture>
 
-Senior Frontend Engineer based in Berlin, building user focused digital products with React, TypeScript, and modern web architectures.  
-I care deeply about **product thinking**, **engineering excellence**, and building systems that scale both technically and in real user value.
+I build digital products end to end, with deep roots in frontend. In 8+ years I have worked in fast-moving agencies, volunteered as a developer in South America, and led frontend on award-winning products in Germany.
 
----
+**A product only matters when people actually use it.** Clean systems and a strong engineering culture serve that goal.
 
-## About me
+[Website](https://www.utkarshnamdeo.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/utkarshnamdeo/) &nbsp;/&nbsp; [Book a call](https://cal.com/utkarshnamdeo) &nbsp;/&nbsp; [Email](mailto:me@unamdeo.com)
 
-I’ve spent almost eight years creating web applications across industries, countries, and teams — starting as a full stack engineer in fast moving agencies, volunteering as a developer in South America, and later leading frontend engineering for award winning digital products in Germany.
+## Now: Roomfull
 
-My work has contributed to companies reaching acquisition milestones, winning international UX awards, and shipping mission critical features that impact thousands of users.
+<a href="https://www.utkarshnamdeo.com/work/roomfull">
+  <img src="./assets/roomfull.jpg" alt="Roomfull front desk: a class check-in list with credits, passes and drop-ins" width="100%">
+</a>
 
-Over the years, I’ve moved from obsessing over “perfect code” to understanding something far more important:  
-**A product only matters when users actually use it.**  
-Clean systems and strong engineering culture support that mission, but the end goal is always delivering real value to real people, on time.
+[Roomfull](https://roomfull.space) is a multi-tenant check-in and operations platform for boutique dance and fitness studios. I own it from architecture and infrastructure to frontend and backend.
 
----
+- **Multi-tenant by design.** I moved it from a single-tenant tool to studio-scoped data, with white-labelling at runtime: one build serves every studio.
+- **Payments the browser cannot tamper with.** All credit and payment logic runs behind a server-side trust boundary.
+- **EU-hosted, tested before every deploy.** Unit, security-rules, end-to-end and visual-regression tests all run in CI.
 
-## My thought process and philosophy
+[Read the case study](https://www.utkarshnamdeo.com/work/roomfull)
 
-- I believe **product impact outweighs aesthetic code**, but clean abstractions and sustainable engineering accelerate product delivery.  
-- I value **clarity over cleverness** — readable, predictable systems outperform overengineered ones.  
-- I advocate for **designing for change**, not just designing for the current sprint.  
-- I see developers as **product collaborators**, not “ticket solvers”.  
-- I ship fast, validate early, and improve continuously.  
-- I care deeply about **user experience**, **performance**, and the hidden cost of complexity.  
-- I follow a simple rule: *build what matters, polish what lasts, remove what doesn’t help*.
+## Selected work
 
----
+| Project | What I did | Outcome |
+| :-- | :-- | :-- |
+| [**JDM Smila**](https://zigzag.is/en/work/jdm-smila-gen-2) | Led 4 frontend engineers from concept to launch of a web and phone app | UX Design Award and German Brand Award |
+| [**GotPhoto**](https://www.gotphoto.com/) | One of two frontend engineers on the core apps; led the move to an Nx monorepo | Company acquired for over €100M |
+| [**Tenera**](https://tenera.io/) | Sole developer of the back-office app | Sign-up, payments and subscriptions delivered end to end |
+| [**Elenas**](https://www.instagram.com/elenas.la) | Built a social commerce app for women entrepreneurs in Latin America | Represented the product on national TV in Colombia |
 
-## What I’ve achieved so far
+```text
+2017      2019      2019      2022      2023      2026
+o---------o---------o---------o---------o---------o
+Hope      Elenas    GotPhoto  Tenera    ZigZag    Roomfull
+Research  Colombia  Germany   Germany   Germany   Berlin
+```
 
-- Built core frontend applications that contributed to a company acquisition valued at **over 100 million euros**.  
-- Led the frontend development of an application that won **UX Design Award** and **German Brand Award**.  
-- Represented a mission driven startup on **national TV in Colombia** while building tech that helped women and single mothers run home based businesses.  
-- Started and scaled frontend systems from scratch across multiple companies, including monorepo setups, design systems, and application rewrites.  
-- Delivered production critical features across Germany, India, and South America, consistently balancing speed, quality, and product priorities.  
-- Grown into a senior engineer known for high ownership, strong communication, and reliable delivery under pressure.
+## How I work
 
----
+- **Impact over aesthetics.** Clean abstractions matter because they speed up delivery.
+- **Clarity over cleverness.** Readable, predictable systems outlast overengineered ones.
+- **Design for change,** not just for the current sprint.
+- **Own the problem, not the ticket.** I communicate early and deliver even when requirements are incomplete.
+- **Leave the team stronger.** I mentor, share context and aim for calm, reliable shipping.
 
-## My favorite tech stack
+> Build what matters, polish what lasts, remove what doesn't help.
 
-I enjoy working with tools that balance power and simplicity.
+## Stack
 
-- **React 19**  
-- **TypeScript**  
-- **Tailwind CSS**  
-- **Vite**  
-- **React Query**  
-- **Framer Motion**  
-- **Firebase & Cloudflare**  
-- **Node.js / Express**  
-- **Monorepo tooling (Turborepo / Nx)**  
-- **Shadcn UI**  
-- **React Native** (experience from Elenas and other mobile projects)
-
-I value frameworks that:  
-→ reduce friction  
-→ scale with complexity  
-→ encourage maintainability  
-→ keep the developer experience enjoyable
+| Area | Tools |
+| :-- | :-- |
+| **Frontend** | React 19, TypeScript, Next.js, Astro, Tailwind CSS, TanStack Query, shadcn/ui, Framer Motion, Vite |
+| **Backend** | Node.js, Express, Cloud Functions, Firestore, GraphQL, Stripe Connect |
+| **Mobile** | React Native, Expo, Capacitor |
+| **Infrastructure** | Firebase, Google Cloud, Cloudflare, GitHub Actions, Docker |
+| **Tooling and quality** | pnpm workspaces, Turborepo, Nx, Vitest, Playwright |
 
 ---
 
-## Work ethics and how I operate
-
-- High ownership mindset — I treat products like my own.  
-- I communicate early, proactively, and transparently.  
-- I solve problems, not just implement tickets.  
-- I keep things simple unless complexity is justified.  
-- I mentor and uplift teams whenever possible.  
-- I strive for calm engineering culture and reliable shipping.  
-- I deliver even under ambiguity and incomplete requirements.  
-- I continuously learn and refine my craft.
-
-These values have shaped how I build, collaborate, and lead projects across teams.
-
----
-
-## Links
-
-- **LinkedIn:** https://www.linkedin.com/in/utkarshnamdeo/  
-- **Website:** https://www.utkarshnamdeo.com  
-- **Hire / Book a call:** https://cal.com/utkarshnamdeo  
-- **Email:** me@unamdeo.com  
-- **Resume (PDF):** [Download here](./utkarsh-namdeo-resume.pdf)
+Open to freelance projects and new opportunities. [Book a call](https://cal.com/utkarshnamdeo) or write to [me@unamdeo.com](mailto:me@unamdeo.com).
