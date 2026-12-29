@@ -11,9 +11,9 @@ I build digital products end to end, with deep roots in frontend. In 8+ years I 
 
 ## Now: Roomfull
 
-<a href="https://www.utkarshnamdeo.com/work/roomfull">
+/*<a href="https://www.utkarshnamdeo.com/work/roomfull">
   <img src="./assets/roomfull.jpg" alt="Roomfull front desk: a class check-in list with credits, passes and drop-ins" width="100%">
-</a>
+</a>*/
 
 [Roomfull](https://roomfull.space) is a multi-tenant check-in and operations platform for boutique dance and fitness studios. I own it from architecture and infrastructure to frontend and backend.
 
